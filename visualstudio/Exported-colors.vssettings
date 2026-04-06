@@ -22,6 +22,11 @@
               <Item Name="Comment" Foreground="0x00606060" Background="0x02000000" BoldFont="No" StrikethroughFont="No" ItalicFont="No" UnderlineFont="No"/>
             </Items>
           </Category>
+          <Category GUID="{58E96763-1D3B-4E05-B6BA-FF7115FD0B7B}" FontName="Consolas" FontSize="10" CharSet="1" FontIsDefault="No">
+            <Items>
+              <Item Name="Visible Whitespace" Foreground="0x00505050" Background="0x00FFFFFF" BoldFont="No" StrikethroughFont="No" ItalicFont="No" UnderlineFont="No"/>
+            </Items>
+          </Category>
           <Category GUID="{75A05685-00A8-4DED-BAE5-E7A50BFA929A}" FontName="Consolas" FontSize="10" CharSet="1" FontIsDefault="No">
             <Items>
               <Item Name="brace matching" Foreground="0x02000000" Background="0x00505050" BoldFont="No" StrikethroughFont="No" ItalicFont="No" UnderlineFont="No"/>
@@ -110,23 +115,18 @@
               <Item Name="MarkerFormatDefinition/HighlightedReference" Foreground="0x02000000" Background="0x00505050" BoldFont="No" StrikethroughFont="No" ItalicFont="No" UnderlineFont="No"/>
             </Items>
           </Category>
-          <Category GUID="{58E96763-1D3B-4E05-B6BA-FF7115FD0B7B}" FontName="Consolas" FontSize="10" CharSet="1" FontIsDefault="No">
-            <Items>
-              <Item Name="Visible Whitespace" Foreground="0x00505050" Background="0x00FFFFFF" BoldFont="No" StrikethroughFont="No" ItalicFont="No" UnderlineFont="No"/>
-            </Items>
-          </Category>
           <Category GUID="{FF349800-EA43-46C1-8C98-878E78F46501}" FontName="Consolas" FontSize="10" CharSet="1" FontIsDefault="No">
             <Items>
-              <Item Name="Brace Matching (Rectangle)" Background="0x00505050" BoldFont="No" StrikethroughFont="No" ItalicFont="No" UnderlineFont="No"/>
-              <Item Name="Track Changes after save" Background="0x00606060" BoldFont="No" StrikethroughFont="No" ItalicFont="No" UnderlineFont="No"/>
-              <Item Name="Track Changes before save" Background="0x0080FFFF" BoldFont="No" StrikethroughFont="No" ItalicFont="No" UnderlineFont="No"/>
+              <Item Name="Brace Matching (Rectangle)" Foreground="0x02000000" Background="0x00505050" BoldFont="No" StrikethroughFont="No" ItalicFont="No" UnderlineFont="No"/>
+              <Item Name="Track Changes after save" Foreground="0x02000000" Background="0x00606060" BoldFont="No" StrikethroughFont="No" ItalicFont="No" UnderlineFont="No"/>
+              <Item Name="Track Changes before save" Foreground="0x02000000" Background="0x0080FFFF" BoldFont="No" StrikethroughFont="No" ItalicFont="No" UnderlineFont="No"/>
               <Item Name="syntax error" Foreground="0x006868F0" Background="0x02000000" BoldFont="No" StrikethroughFont="No" ItalicFont="No" UnderlineFont="No"/>
             </Items>
           </Category>
-          <Category GUID="{B36B0228-DBAD-4DB0-B9C7-2AD3E572010F}" FontName="Segoe UI" FontSize="9" CharSet="1" FontIsDefault="No">
+          <Category GUID="{C4AC9E09-4F89-42EE-8E40-C274D224C122}" FontName="Consolas" FontSize="10" CharSet="1" FontIsDefault="No">
             <Items/>
           </Category>
-          <Category GUID="{C4AC9E09-4F89-42EE-8E40-C274D224C122}" FontName="Consolas" FontSize="10" CharSet="1" FontIsDefault="No">
+          <Category GUID="{B36B0228-DBAD-4DB0-B9C7-2AD3E572010F}" FontName="Segoe UI" FontSize="9" CharSet="1" FontIsDefault="No">
             <Items/>
           </Category>
         </Categories>
