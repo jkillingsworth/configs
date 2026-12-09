@@ -523,12 +523,13 @@
     "workbench.commandPalette.history": 0,
     "workbench.editor.decorations.colors": false,
     "workbench.editor.openPositioning": "last",
+    "workbench.editor.useModal": "off",
+    "workbench.experimental.modernUI": false,
     "workbench.iconTheme": "vs-minimal",
     "workbench.panel.defaultLocation": "right",
     "workbench.sideBar.location": "right",
     "workbench.startupEditor": "none",
     "workbench.tree.indent": 20,
-    "workbench.editor.useModal": "off",
     //---------------------------------------------------------------------------------------------
     // General settings for terminal
     //---------------------------------------------------------------------------------------------
@@ -541,7 +542,7 @@
     "terminal.integrated.rightClickBehavior": "default",
     "terminal.integrated.shellIntegration.decorationsEnabled": "never",
     "terminal.integrated.stickyScroll.enabled": false,
-    "terminal.integrated.tabs.enabled": false,
+    "terminal.integrated.tabs.enabled": true,
     //---------------------------------------------------------------------------------------------
     // Language settings for F#
     //---------------------------------------------------------------------------------------------
