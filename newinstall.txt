@@ -64,9 +64,9 @@ Windows 10 22H2
   - About
     - Rename this PC to "Echo"
     - Navigate to "Advanced system settings"
-      - See .\windows\system-properties-advanced-performance-1.png
-      - See .\windows\system-properties-advanced-performance-2.png (optional)
-      - See .\windows\system-properties-remote.png
+      - See .\windows\10\system-properties-advanced-performance-1.png
+      - See .\windows\10\system-properties-advanced-performance-2.png (optional)
+      - See .\windows\10\system-properties-remote.png
 
 - Settings->Devices
   - Printers & scanners
@@ -170,7 +170,7 @@ Windows 10 22H2
     - Navigate to "Advanced Search Indexer Settings"
       - If it exists, remove "Favorites"
       - If it exists, remove "Internet Explorer History"
-      - See .\windows\indexing-options.png
+      - See .\windows\10\indexing-options.png
 
 - Settings->Privacy
   - General
@@ -225,8 +225,8 @@ Windows 10 22H2
   - For option "View by" select "Small icons"
 
 - Control Panel->File Explorer Options
-  - See .\windows\folder-options-general.png
-  - See .\windows\folder-options-view.png
+  - See .\windows\10\folder-options-general.png
+  - See .\windows\10\folder-options-view.png
 
 - Control Panel->User Accounts
   - Navigate to "Change User Account Control settings"
@@ -237,7 +237,7 @@ Windows 10 22H2
 - Remove all the pinned items from the taskbar
 - Remove all the pinned items from the start menu
 - Add preferred programs to start menu
-  - See .\windows\start-menu.png
+  - See .\windows\10\start-menu.png
   - Create "File Explorer" icon that opens at target location "C:\"
     - Create shortcut to "Local Disk (C:)"
     - Change shortcut name to "File Explorer"
@@ -267,7 +267,7 @@ Microsoft Defender Antivirus (optional)
           - Real-time Protection
             - Enable "Turn off real-time protection"
 
-- See .\windows\microsoft-defender-antivirus.reg
+- See .\windows\10\microsoft-defender-antivirus.reg
 
 ---------------------------------------------------------------------------------------------------
 
@@ -276,7 +276,7 @@ Windows Search
 - Edit group policy
   - User Configuration
     - Administrative Templates
-      - Windows components
+      - Windows Components
         - File Explorer
           - Enable "Turn off display of recent search entries in the File Explorer search box"
 
@@ -297,7 +297,7 @@ File Explorer
   - Right-click the "Hidden items" option
   - Select the "Add to Quick Access Toolbar" option
 - Adjust navigation pane width
-  - See .\windows\file-explorer.png
+  - See .\windows\10\file-explorer.png
 
 ---------------------------------------------------------------------------------------------------
 
@@ -313,8 +313,8 @@ Notepad
 Console
 
 - Configure console defaults in registry
-  - See .\windows\console.reg
-  - See .\windows\console-colors.reg (optional)
+  - See .\windows\10\console.reg
+  - See .\windows\10\console-colors.reg (optional)
 
 ---------------------------------------------------------------------------------------------------
 
@@ -1155,8 +1155,8 @@ Setup context menu
   - Navigate to "HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Blocked"
   - Add "{CB3B0003-8088-4EDE-8769-8B354AB2FF8C}"
 
-- See .\windows\context-menu.reg
-- See .\windows\context-menu-undo.reg
+- See .\windows\10\context-menu.reg
+- See .\windows\10\context-menu-undo.reg
 
 ===================================================================================================
 Miscellaneous
